@@ -1,0 +1,153 @@
+{
+  "excludedZeroDmlTables": [
+    "images",
+    "image_relations",
+    "skill_object_references",
+    "skill_templates",
+    "game_releases",
+    "game_release_active"
+  ],
+  "exportedFromCommit": "dd7d81b5c2e466a2bef3a521ff74c4e6c96b1b75",
+  "files": {
+    ".gitignore": {
+      "bytes": 58,
+      "sha256": "2d595f9b1ea3e32236aa0d53052561ca2cfcb60f7366f738f6f4e884876831e4"
+    },
+    "DATA_STRUCTURE_SHARING.html": {
+      "bytes": 6080,
+      "sha256": "c14b5aacbc8ebe495b3091180133986437a6138fc845d8c4c4d0455e53579294"
+    },
+    "LICENSE": {
+      "bytes": 4551,
+      "sha256": "d9c6f6f2bc9bf59073fca4ad6069d62cdfc9fce5076e9f10fb39e9d3ef186f33"
+    },
+    "README.md": {
+      "bytes": 2013,
+      "sha256": "df4c557c91134780114b56dfcc8ed390fac43aa0ba9a960576afdb2fc8416736"
+    },
+    "ddl/01_schema.sql": {
+      "bytes": 60596,
+      "sha256": "6f898f2d2915fb48f1c95f8b63e5fa3a86be47684f36f91f4257125e4adb21e0"
+    },
+    "ddl/02_triggers.sql": {
+      "bytes": 1656,
+      "sha256": "06a8c3e27474889c83f3c5ba39404105b95bb42bda0e231b391f70b24391d995"
+    },
+    "dml/lol/01_game_and_rules.sql": {
+      "bytes": 3849,
+      "sha256": "b5eb55e75d271b7ff540c6003fde4e2b44a680d2427d3d920385fae9e12cc4b2"
+    },
+    "dml/lol/02_catalogs.sql": {
+      "bytes": 75113,
+      "sha256": "56555c9d177545213bb74c47ab64598cdb5128e327fa1710d8cc6faa3585b8ef"
+    },
+    "dml/lol/03_characters.sql": {
+      "bytes": 2924380,
+      "sha256": "87f43a11909bc5b7cf95f2f0039ce94603eee1f3abf181ee556ea8ce23e55123"
+    },
+    "dml/lol/04_equipment.sql": {
+      "bytes": 113675,
+      "sha256": "49167723a6fa9d415edaee868d6cacefcae7a6b740cf0c168c93466804c1b3e2"
+    },
+    "dml/lol/05_skills.sql": {
+      "bytes": 10806317,
+      "sha256": "06b5cd094b2e981c9dce6ac7512a764a0d6112ef96fe26617a9d8373eb55efec"
+    },
+    "dml/lol/06_builds.sql": {
+      "bytes": 59502,
+      "sha256": "2632b131321eef61df2cf3ab70bd53c2fb383b9c16e299544d9dc731420417b7"
+    },
+    "dml/lol/07_relations.sql": {
+      "bytes": 168487,
+      "sha256": "7b850bccddbb157899a8ce88030431831be97530673b0118bf63ec9b14d1c024"
+    },
+    "scripts/load.sql": {
+      "bytes": 442,
+      "sha256": "997587f5e945283632495920a489e4f11ff5ed271170b6c11e964a509a46fa1b"
+    }
+  },
+  "games": [
+    {
+      "activationSeq": 13,
+      "gameId": "lol",
+      "gameName": "lol",
+      "packageBytesSize": 14170274,
+      "packageDigest": "550c11bc983d1a31bc64d04470976b8788ad7ba03b34019fae022633c0f96f93",
+      "publishedAt": "2026-12-25T13:32:23.630715273Z",
+      "releaseLabel": "viewer-20261225-002-kennen-sylas",
+      "releaseNumber": 13,
+      "tableRowCounts": {
+        "attributes": 34,
+        "build_groups": 7,
+        "build_option_skill_relations": 65,
+        "build_options": 74,
+        "build_systems": 2,
+        "character_attributes": 172,
+        "character_category_relations": 0,
+        "character_skill_relations": 1033,
+        "characters": 172,
+        "damage_types": 3,
+        "equipment": 198,
+        "equipment_attributes": 198,
+        "equipment_category_relations": 0,
+        "equipment_skill_relations": 126,
+        "game_categories": 0,
+        "game_level_configs": 1,
+        "game_rules": 4,
+        "game_skill_relations": 2,
+        "games": 1,
+        "modifier_zones": 43,
+        "skill_categories": 6,
+        "skill_category_relations": 1065,
+        "skill_effects": 1481,
+        "skill_formulas": 1854,
+        "skill_internal_states": 134,
+        "skill_parameters": 8155,
+        "skill_processes": 423,
+        "skill_trigger_rules": 1069,
+        "skills": 1089,
+        "status_categories": 4,
+        "status_category_relations": 7,
+        "statuses": 7
+      },
+      "workspaceDigest": "1b42cc98e366eb4517ab72d97e054478b3f4b42dffb86050e72c76a707e707a7"
+    }
+  ],
+  "includedTables": [
+    "games",
+    "game_level_configs",
+    "game_rules",
+    "game_categories",
+    "attributes",
+    "skill_categories",
+    "damage_types",
+    "modifier_zones",
+    "status_categories",
+    "statuses",
+    "status_category_relations",
+    "characters",
+    "character_attributes",
+    "character_category_relations",
+    "equipment",
+    "equipment_attributes",
+    "equipment_category_relations",
+    "skills",
+    "skill_category_relations",
+    "skill_parameters",
+    "skill_formulas",
+    "skill_effects",
+    "skill_internal_states",
+    "skill_processes",
+    "skill_trigger_rules",
+    "build_systems",
+    "build_options",
+    "build_groups",
+    "build_option_skill_relations",
+    "character_skill_relations",
+    "equipment_skill_relations",
+    "game_skill_relations"
+  ],
+  "manifestVersion": 1,
+  "packageSchemaVersion": 6,
+  "repositoryUrl": "https://github.com/JeanbartBiubiu/sqlBackup"
+}
